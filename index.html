@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Diego</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <nav class="main-nav">
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main id="inicio">
+        <aside>
+            <img src="assets/img/foto.jpg" alt="Foto de perfil de Diego Cervetti">
+            
+            <h2 id="sobre-mi">Sobre mí</h2>
+            <p>Mi enfoque combina la estética visual con la funcionalidad y la estrategia de marca. Con experiencia en agencias y como freelance, he desarrollado proyectos gráficos y visuales que impulsan resultados y conectan con la audiencia. Mi objetivo es crear soluciones de diseño efectivas.</p>
+
+            <h2><i class="fa-solid fa-language"></i> Idiomas</h2>
+            <div class="idioma">
+                <span>Español</span>
+                <div class="barra"><div class="nivel" style="width:100%"></div></div>
+            </div>
+            <div class="idioma">
+                <span>Inglés</span>
+                <div class="barra"><div class="nivel" style="width:60%"></div></div>
+            </div>
+            
+            <h2><i class="fa-solid fa-address-book"></i> Contacto</h2>
+            <div class="contacto-info">
+                <p><i class="fa-solid fa-envelope"></i> diego@email.com</p>
+                <p><i class="fa-solid fa-phone"></i> +54 9 11 1234 5678</p>
+                <p><i class="fa-solid fa-globe"></i> <a href="http://www.diegocv.com">www.diegocv.com</a></p>
+            </div>
+        </aside>
+
+        <section>
+            <header>
+                <h1>Diego</h1>
+                <h2>Diseñador Gráfico & Estratega Visual</h2>
+            </header>
+
+            <h3 id="servicios"><i class="fa-solid fa-cogs"></i> Qué Hago (Servicios)</h3>
+            <div class="servicios-bloque">
+                <div class="servicio-item">
+                    <h4>Identidad de Marca</h4>
+                    <p>Diseño de logotipos, y estrategia visual completa.</p>
+                </div>
+                <div class="servicio-item">
+                    <h4>Diseño Web/UI-UX</h4>
+                    <p>Diseño de interfaces atractivas y funcionales para sitios web y apps.</p>
+                </div>
+                <div class="servicio-item">
+                    <h4>Material de Marketing</h4>
+                    <p>Diseño de folletos, presentaciones, infografías y material impreso.</p>
+                </div>
+            </div>
+
+            <h3 id="proyectos"><i class="fa-solid fa-briefcase"></i> Experiencia</h3>
+            <ul>
+                <li>
+                    <strong>Agencia de Publicidad</strong> — Diseñador (2020–2023) 
+                    <p class="experiencia-desc">Desarrollo de campañas gráficas y branding visual para clientes nacionales.</p>
+                </li>
+                <li>
+                    <strong>Freelance</strong> — Diseñador (2017–2020) 
+                    <p class="experiencia-desc">Proyectos de diseño editorial, web y social media.</p>
+                </li>
+            </ul>
+
+            <h3><i class="fa-solid fa-graduation-cap"></i> Educación</h3>
+            <ul>
+                <li><strong>Diseño Gráfico</strong> — Universidad UBA (2013–2017)</li>
+            </ul>
+
+            <h3><i class="fa-solid fa-tools"></i> Tecnologías & Skills</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Área</th>
+                        <th>Herramienta/Lenguaje</th>
+                        <th>Nivel</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Diseño Gráfico</td><td>Adobe Photoshop</td><td>Avanzado</td></tr>
+                    <tr><td>Diseño Gráfico</td><td>Adobe Illustrator</td><td>Avanzado</td></tr>
+                    <tr><td>Prototipado</td><td>Figma</td><td>Intermedio</td></tr>
+                    <tr><td>Web</td><td>HTML & CSS</td><td>Básico/Intermedio</td></tr>
+                </tbody>
+            </table>
+
+            <div class="skills">
+                <span><i class="fa-solid fa-paintbrush"></i> Branding</span>
+                <span><i class="fa-solid fa-code"></i> Maquetación</span>
+                <span><i class="fa-solid fa-video"></i> Animación</span>
+                <span><i class="fa-solid fa-lightbulb"></i> Creatividad</span>
+            </div>
+
+            <h3 id="contacto"><i class="fa-solid fa-envelope-open-text"></i> Hablemos</h3>
+            <form action="#" class="formulario">
+                <div class="form-group">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn-enviar"><i class="fa-solid fa-paper-plane"></i> Enviar Mensaje</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
